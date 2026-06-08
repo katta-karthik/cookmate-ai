@@ -1,0 +1,255 @@
+[
+  {
+    "id": "r005",
+    "name": "Masala Maggi",
+    "ingredients": [
+      { "name": "Maggi noodles", "quantity": "1 pack (70g)" },
+      { "name": "Onion", "quantity": "1 small, finely chopped" },
+      { "name": "Tomato", "quantity": "1 small, finely chopped" },
+      { "name": "Green peas", "quantity": "2 tbsp" },
+      { "name": "Carrot", "quantity": "2 tbsp, finely chopped" },
+      { "name": "Green chili", "quantity": "1, finely chopped" },
+      { "name": "Butter", "quantity": "1 tbsp" },
+      { "name": "Maggi tastemaker", "quantity": "1 sachet" },
+      { "name": "Turmeric powder", "quantity": "1/4 tsp" },
+      { "name": "Kashmiri chili powder", "quantity": "1/2 tsp" },
+      { "name": "Water", "quantity": "1.5 cups" },
+      { "name": "Fresh coriander", "quantity": "1 tbsp, chopped" }
+    ],
+    "steps": [
+      { "id": 1, "instruction": "Heat butter in a pan over medium heat. Add finely chopped onion and green chili. Sauté for 1 minute until onions turn translucent.", "duration": 60, "tip": "Butter gives Maggi a rich, creamy flavor compared to oil.", "expectedResult": "Slightly translucent onions, fragrant", "validationKeywords": ["soft onion", "fragrant"] },
+      { "id": 2, "instruction": "Add chopped tomatoes, carrots, and peas. Sauté for 2 minutes. Add turmeric and Kashmiri chili powder for extra color and flavor.", "duration": 120, "tip": "Cooking the veggies slightly ensures they have a bite but aren't raw.", "expectedResult": "Softened mixed vegetables coated in spices", "validationKeywords": ["mixed vegetables", "spicy"] },
+      { "id": 3, "instruction": "Pour 1.5 cups of water into the pan and bring to a rolling boil. Stir in the Maggi tastemaker powder.", "duration": 90, "tip": "Always boil the water with the tastemaker before adding the noodles for even flavor distribution.", "expectedResult": "Boiling spicy broth", "validationKeywords": ["boiling", "red", "bubbling broth"] },
+      { "id": 4, "instruction": "Break the Maggi noodle cake into two and drop it into the boiling broth. Stir gently and cook for 2 minutes on medium-high heat until the water is almost absorbed.", "duration": 120, "tip": "Take it off the heat when it's slightly soupy; it thickens as it cools.", "expectedResult": "Golden, perfectly cooked noodles with a thick sauce", "validationKeywords": ["golden", "saucy", "cooked noodles"] },
+      { "id": 5, "instruction": "Turn off the heat, garnish with fresh coriander, and serve immediately while hot.", "duration": 30, "tip": "Eating immediately ensures the best texture before noodles get soggy.", "expectedResult": "Hot, vibrant Masala Maggi ready to eat", "validationKeywords": ["garnished", "ready", "hot"] }
+    ]
+  },
+  {
+    "id": "r007",
+    "name": "Rajma Chawal",
+    "ingredients": [
+      { "name": "Rajma (Red Kidney Beans)", "quantity": "1.5 cups, soaked overnight" },
+      { "name": "Basmati Rice", "quantity": "1.5 cups, washed and soaked" },
+      { "name": "Onion", "quantity": "2 large, finely chopped" },
+      { "name": "Tomatoes", "quantity": "3 large, pureed" },
+      { "name": "Ginger-garlic paste", "quantity": "2 tbsp" },
+      { "name": "Green chilies", "quantity": "2, slit" },
+      { "name": "Bay leaf", "quantity": "1" },
+      { "name": "Black cardamom", "quantity": "1" },
+      { "name": "Cumin seeds", "quantity": "1 tsp" },
+      { "name": "Kashmiri red chili powder", "quantity": "1 tbsp" },
+      { "name": "Coriander powder", "quantity": "1 tbsp" },
+      { "name": "Turmeric powder", "quantity": "½ tsp" },
+      { "name": "Garam masala", "quantity": "1 tsp" },
+      { "name": "Kasuri methi", "quantity": "1 tsp" },
+      { "name": "Oil or Ghee", "quantity": "3 tbsp" },
+      { "name": "Salt", "quantity": "to taste" },
+      { "name": "Fresh Coriander", "quantity": "for garnish" }
+    ],
+    "steps": [
+      { "id": 1, "instruction": "Drain the soaked rajma. In a pressure cooker, add rajma, 4 cups water, salt, bay leaf, and black cardamom. Cook for 1 whistle on high, then lower heat and cook for 20-25 minutes (about 6-8 whistles).", "duration": 1500, "tip": "Properly cooked rajma should melt in your mouth without disintegrating in the pot.", "expectedResult": "Soft, easily mashable kidney beans in dark broth", "validationKeywords": ["soft", "mashable", "cooked through"] },
+      { "id": 2, "instruction": "While rajma cooks, prepare the rice. Boil 4 cups of water in a pot, add the soaked basmati rice, 1 tsp oil, and a pinch of salt. Cook until rice is tender. Drain water and set aside.", "duration": 900, "tip": "Adding oil ensures the rice grains remain separate.", "expectedResult": "Fluffy, long-grained white rice", "validationKeywords": ["fluffy", "white rice", "cooked"] },
+      { "id": 3, "instruction": "Heat ghee or oil in a heavy-bottomed pan. Add cumin seeds and let them splutter. Add finely chopped onions and sauté until they are deeply golden brown.", "duration": 420, "tip": "The deep caramelization of onions gives rajma its rich color and flavor.", "expectedResult": "Deep golden brown caramelized onions", "validationKeywords": ["golden brown", "caramelized", "sautéed"] },
+      { "id": 4, "instruction": "Add ginger-garlic paste and slit green chilies. Sauté for 1-2 minutes until the raw smell goes away.", "duration": 120, "tip": "Stir constantly so the ginger doesn't stick to the bottom.", "expectedResult": "Aromatic onion-garlic mixture", "validationKeywords": ["aromatic", "mixed"] },
+      { "id": 5, "instruction": "Lower the heat. Add turmeric, Kashmiri red chili powder, and coriander powder. Sauté for 30 seconds, then immediately add the tomato puree to prevent spices from burning.", "duration": 60, "tip": "Frying dry spices briefly in oil unlocks their full flavor.", "expectedResult": "Red, spicy tomato-onion base", "validationKeywords": ["red base", "tomato puree"] },
+      { "id": 6, "instruction": "Cook the masala on medium heat for 8-10 minutes, stirring occasionally, until the oil begins to separate and leave the sides of the pan.", "duration": 600, "tip": "Oil separation is the universal sign that your masala is perfectly cooked.", "expectedResult": "Thick, dark red masala with oil at edges", "validationKeywords": ["thick masala", "oil separates", "dark red"] },
+      { "id": 7, "instruction": "Add the boiled rajma along with its cooking water to the masala. Bring to a boil. Mash about 2-3 tablespoons of the rajma against the side of the pan to naturally thicken the gravy.", "duration": 300, "tip": "Mashing some beans creates the signature creamy texture of authentic Rajma.", "expectedResult": "Thickening rajma curry", "validationKeywords": ["thick curry", "mixed beans"] },
+      { "id": 8, "instruction": "Simmer on low heat for 15 minutes so the beans absorb the flavors. Stir in garam masala and crushed kasuri methi. Garnish with fresh coriander and serve hot over rice.", "duration": 900, "tip": "Letting it rest for an hour before eating makes it taste even better!", "expectedResult": "Rich, thick, aromatic Rajma curry ready to serve", "validationKeywords": ["aromatic", "rich gravy", "finished"] }
+    ]
+  },
+  {
+    "id": "r008",
+    "name": "Egg Fried Rice",
+    "ingredients": [
+      { "name": "Cooked rice (day-old)", "quantity": "2 cups, cooled" },
+      { "name": "Eggs", "quantity": "3 large" },
+      { "name": "Garlic", "quantity": "1 tbsp, finely minced" },
+      { "name": "Spring onions", "quantity": "3 stalks, whites and greens separated" },
+      { "name": "Carrot", "quantity": "1 small, finely diced" },
+      { "name": "French beans", "quantity": "6-7, finely diced" },
+      { "name": "Soy sauce", "quantity": "2 tbsp" },
+      { "name": "Vinegar", "quantity": "1 tsp" },
+      { "name": "Black pepper", "quantity": "1 tsp, freshly cracked" },
+      { "name": "Salt", "quantity": "to taste" },
+      { "name": "Oil", "quantity": "3 tbsp" }
+    ],
+    "steps": [
+      { "id": 1, "instruction": "Crack the eggs into a bowl, add a pinch of salt and pepper, and whisk well. Heat 1 tbsp oil in a wok or large pan on medium heat. Pour in the eggs and gently scramble until just set but still soft. Remove to a plate.", "duration": 120, "tip": "Don't overcook the eggs; they will cook further when mixed with the rice later.", "expectedResult": "Soft, fluffy scrambled eggs", "validationKeywords": ["scrambled", "soft eggs", "fluffy"] },
+      { "id": 2, "instruction": "In the same wok, heat 2 tbsp oil on HIGH heat. Add minced garlic and the white part of the spring onions. Stir-fry rapidly for 15 seconds until aromatic.", "duration": 30, "tip": "High heat is essential for authentic wok-hei flavor.", "expectedResult": "Aromatic, sizzling garlic and onions", "validationKeywords": ["sizzling", "aromatic"] },
+      { "id": 3, "instruction": "Add the finely diced carrots and french beans. Stir-fry for 2-3 minutes until they are slightly tender but retain a strong crunch.", "duration": 180, "tip": "Keep everything moving constantly so it doesn't burn.", "expectedResult": "Bright, slightly blistered crunchy vegetables", "validationKeywords": ["crunchy", "blistered", "stir-fried veggies"] },
+      { "id": 4, "instruction": "Add the cold, day-old cooked rice to the wok. Use your spatula to break up any clumps. Toss vigorously with the vegetables for 2 minutes.", "duration": 120, "tip": "Day-old chilled rice is crucial as it prevents the fried rice from becoming mushy.", "expectedResult": "Separated rice grains mixed with veggies", "validationKeywords": ["separated grains", "mixed rice"] },
+      { "id": 5, "instruction": "Pour the soy sauce and vinegar evenly over the rice. Sprinkle black pepper and salt. Toss everything continuously on high heat until the rice is evenly colored and steaming hot.", "duration": 120, "tip": "Pour soy sauce around the edges of the hot wok to caramelize it slightly before mixing into the rice.", "expectedResult": "Steaming, evenly colored golden-brown fried rice", "validationKeywords": ["golden-brown", "steaming", "coated rice"] },
+      { "id": 6, "instruction": "Add the soft scrambled eggs back into the wok. Toss gently to distribute the eggs throughout the rice. Finally, stir in the green parts of the spring onions and remove from heat.", "duration": 60, "tip": "Spring onion greens lose their color if cooked too long, so add them at the very end.", "expectedResult": "Perfect Egg Fried Rice ready to serve", "validationKeywords": ["mixed eggs", "spring onions", "ready"] }
+    ]
+  },
+  {
+    "id": "r010",
+    "name": "Protein Oats Bowl",
+    "ingredients": [
+      { "name": "Rolled oats", "quantity": "½ cup" },
+      { "name": "Eggs", "quantity": "2 large" },
+      { "name": "Spinach", "quantity": "1 cup, chopped" },
+      { "name": "Onion", "quantity": "¼, finely chopped" },
+      { "name": "Tomato", "quantity": "½, finely chopped" },
+      { "name": "Green chili", "quantity": "1, finely chopped" },
+      { "name": "Turmeric powder", "quantity": "¼ tsp" },
+      { "name": "Black pepper", "quantity": "½ tsp" },
+      { "name": "Salt", "quantity": "to taste" },
+      { "name": "Water or milk", "quantity": "1 cup" },
+      { "name": "Olive oil or butter", "quantity": "1 tsp" }
+    ],
+    "steps": [
+      { "id": 1, "instruction": "In a small pot, bring water or milk to a boil. Add rolled oats and a pinch of salt. Reduce heat to low and simmer for 5-7 minutes, stirring occasionally.", "duration": 420, "tip": "Using half milk and half water makes the oats creamier.", "expectedResult": "Thick, creamy cooked oats", "validationKeywords": ["creamy", "thick", "cooked oats"] },
+      { "id": 2, "instruction": "While the oats cook, heat oil or butter in a non-stick pan over medium heat. Add chopped onion and green chili, sautéing until the onion softens.", "duration": 180, "tip": "Keep the heat medium so the onions sweeten rather than burn.", "expectedResult": "Softened, translucent onions", "validationKeywords": ["soft", "translucent", "sautéed"] },
+      { "id": 3, "instruction": "Add chopped tomatoes and turmeric. Cook for 2 minutes until tomatoes break down. Then toss in the chopped spinach and cook just until it wilts.", "duration": 120, "tip": "Don't overcook the spinach; it should stay vibrant green.", "expectedResult": "Wilted spinach mixed with tomatoes", "validationKeywords": ["wilted", "mixed", "vegetables"] },
+      { "id": 4, "instruction": "Crack the eggs directly into the pan over the vegetables. Season with salt and pepper. Scramble everything together until the eggs are softly cooked.", "duration": 180, "tip": "Take the pan off the heat just before the eggs look fully done, as residual heat will finish them.", "expectedResult": "Soft, fluffy scrambled eggs mixed with vegetables", "validationKeywords": ["scrambled", "fluffy", "cooked eggs"] },
+      { "id": 5, "instruction": "Transfer the warm, creamy oats to a serving bowl. Top immediately with the savory egg and spinach scramble. Garnish with extra black pepper and serve hot.", "duration": 60, "tip": "Mix the eggs into the oats while eating for the best flavor distribution.", "expectedResult": "A vibrant, protein-packed bowl of oats and eggs", "validationKeywords": ["assembled bowl", "topped", "ready"] }
+    ]
+  },
+  {
+    "id": "r012",
+    "name": "Masala Dosa",
+    "ingredients": [
+      { "name": "Dosa Batter", "quantity": "2 cups" },
+      { "name": "Potatoes", "quantity": "3 medium, boiled and roughly mashed" },
+      { "name": "Onion", "quantity": "1 large, thinly sliced" },
+      { "name": "Green chilies", "quantity": "2, chopped" },
+      { "name": "Ginger", "quantity": "1 inch, grated" },
+      { "name": "Mustard Seeds", "quantity": "1 tsp" },
+      { "name": "Chana Dal", "quantity": "1 tsp" },
+      { "name": "Urad Dal", "quantity": "1 tsp" },
+      { "name": "Curry leaves", "quantity": "1 sprig" },
+      { "name": "Turmeric", "quantity": "½ tsp" },
+      { "name": "Oil or Ghee", "quantity": "3 tbsp" },
+      { "name": "Salt", "quantity": "to taste" }
+    ],
+    "steps": [
+      { "id": 1, "instruction": "Make the potato masala: Heat 1 tbsp oil in a pan. Add mustard seeds, chana dal, and urad dal. Fry until dals turn golden brown.", "duration": 120, "tip": "The dals add a beautiful crunch to the soft potato filling.", "expectedResult": "Spluttering mustard seeds and golden roasted dals", "validationKeywords": ["golden", "spluttering", "roasted"] },
+      { "id": 2, "instruction": "Add curry leaves, chopped green chilies, grated ginger, and sliced onions. Sauté until onions are translucent (not brown).", "duration": 180, "tip": "For authentic masala, the onions should remain slightly crunchy.", "expectedResult": "Translucent, slightly crunchy onions", "validationKeywords": ["translucent", "onions", "softened"] },
+      { "id": 3, "instruction": "Add turmeric and salt. Mix well, then add the boiled and mashed potatoes. Add 2 tbsp of water, mix thoroughly, and cook for 2-3 minutes until it forms a cohesive, moist filling. Set aside.", "duration": 240, "tip": "Adding a splash of water prevents the masala from being too dry.", "expectedResult": "Moist, yellow spiced potato mash", "validationKeywords": ["yellow", "moist", "mashed potato"] },
+      { "id": 4, "instruction": "Heat a non-stick or cast-iron tawa (griddle) on medium-high. Sprinkle a few drops of water; if it sizzles and evaporates immediately, the tawa is ready. Wipe it clean with a tissue.", "duration": 60, "tip": "Wiping the pan cools it just enough to allow the batter to spread thinly without clumping.", "expectedResult": "Clean, hot tawa ready for batter", "validationKeywords": ["clean", "hot pan", "wiped"] },
+      { "id": 5, "instruction": "Pour a ladle full of batter in the center. Using the back of the ladle, quickly spread it outward in a continuous circular motion to form a thin, large crepe.", "duration": 60, "tip": "Use swift, light pressure when spreading the batter.", "expectedResult": "Thin, even circular layer of batter on pan", "validationKeywords": ["thin", "circular", "even spread"] },
+      { "id": 6, "instruction": "Drizzle 1 tsp of oil or ghee around the edges and over the center. Cook on medium heat until the bottom turns golden brown and crisp.", "duration": 180, "tip": "Patience is key—let it crisp up on medium heat rather than burning on high.", "expectedResult": "Dosa with a crispy, golden-brown bottom", "validationKeywords": ["golden brown", "crispy", "cooked edges"] },
+      { "id": 7, "instruction": "Place a generous portion of the potato masala in the center of the dosa. Fold the dosa over the filling (half or rolled) and serve immediately.", "duration": 60, "tip": "Serve immediately so the dosa remains perfectly crisp.", "expectedResult": "Crisp, golden folded dosa with filling inside", "validationKeywords": ["folded", "stuffed", "crisp"] }
+    ]
+  },
+  {
+    "id": "r013",
+    "name": "Palak Paneer",
+    "ingredients": [
+      { "name": "Spinach", "quantity": "500g, washed thoroughly" },
+      { "name": "Paneer", "quantity": "250g, cubed" },
+      { "name": "Onion", "quantity": "1 large, finely chopped" },
+      { "name": "Tomato", "quantity": "2 medium, chopped" },
+      { "name": "Ginger-garlic paste", "quantity": "1 tbsp" },
+      { "name": "Green chilies", "quantity": "2" },
+      { "name": "Cumin seeds", "quantity": "1 tsp" },
+      { "name": "Turmeric powder", "quantity": "¼ tsp" },
+      { "name": "Coriander powder", "quantity": "1 tsp" },
+      { "name": "Garam masala", "quantity": "½ tsp" },
+      { "name": "Fresh Cream", "quantity": "3 tbsp" },
+      { "name": "Butter or Ghee", "quantity": "2 tbsp" },
+      { "name": "Salt", "quantity": "to taste" }
+    ],
+    "steps": [
+      { "id": 1, "instruction": "Boil 4 cups of water. Add spinach leaves and blanch for 2 minutes. Immediately transfer to ice-cold water to retain the bright green color.", "duration": 180, "tip": "Ice water shock is the secret to a vibrant green palak paneer.", "expectedResult": "Bright green blanched spinach leaves", "validationKeywords": ["blanched", "bright green", "spinach"] },
+      { "id": 2, "instruction": "Blend the blanched spinach with green chilies into a smooth puree without adding too much water. Set aside.", "duration": 120, "tip": "A perfectly smooth puree makes the gravy silky.", "expectedResult": "Smooth, vibrant green puree", "validationKeywords": ["smooth", "puree", "green"] },
+      { "id": 3, "instruction": "In a pan, heat butter or ghee. Lightly pan-fry the paneer cubes until slightly golden (optional). Remove and soak in warm water to keep them soft.", "duration": 240, "tip": "Soaking in warm water prevents the paneer from becoming rubbery.", "expectedResult": "Lightly golden soft paneer cubes", "validationKeywords": ["golden", "paneer", "soft"] },
+      { "id": 4, "instruction": "In the same pan, add cumin seeds. When they splutter, add finely chopped onions and sauté until golden brown.", "duration": 300, "tip": "Take time to properly brown the onions for a sweeter, deeper flavor base.", "expectedResult": "Golden brown onions", "validationKeywords": ["golden brown", "onions", "sautéed"] },
+      { "id": 5, "instruction": "Add ginger-garlic paste and sauté for 1 minute until the raw smell disappears. Then add chopped tomatoes, turmeric, coriander powder, and salt. Cook until tomatoes are mushy and oil separates.", "duration": 360, "tip": "Mashing the tomatoes as they cook helps form a cohesive base.", "expectedResult": "Thick, oily onion-tomato masala", "validationKeywords": ["mushy", "oil separates", "masala"] },
+      { "id": 6, "instruction": "Pour in the spinach puree. Mix well with the masala and simmer on low heat for 5 minutes. Do not cover the pan, or the spinach will lose its color.", "duration": 300, "tip": "Never cover the pot while cooking spinach to keep it bright green.", "expectedResult": "Simmering green gravy", "validationKeywords": ["simmering", "green gravy", "bubbling"] },
+      { "id": 7, "instruction": "Add the paneer cubes and garam masala. Stir gently and cook for 2 more minutes. Turn off the heat, stir in fresh cream, and serve hot.", "duration": 180, "tip": "Add cream only after turning off the heat to prevent it from splitting.", "expectedResult": "Rich, creamy palak paneer ready to serve", "validationKeywords": ["creamy", "rich", "finished"] }
+    ]
+  },
+  {
+    "id": "r014",
+    "name": "Bagara Baingan",
+    "ingredients": [
+      { "name": "Small Eggplants (Brinjal)", "quantity": "500g, washed and slit into quarters keeping stem intact" },
+      { "name": "Peanuts", "quantity": "¼ cup, roasted" },
+      { "name": "Sesame Seeds", "quantity": "2 tbsp, roasted" },
+      { "name": "Dry Coconut (Kopra)", "quantity": "2 tbsp, grated and roasted" },
+      { "name": "Coriander seeds", "quantity": "1 tbsp, roasted" },
+      { "name": "Tamarind Pulp", "quantity": "3 tbsp" },
+      { "name": "Jaggery", "quantity": "1 tsp" },
+      { "name": "Onion", "quantity": "1 large, finely chopped" },
+      { "name": "Ginger-garlic paste", "quantity": "1 tbsp" },
+      { "name": "Mustard seeds", "quantity": "1 tsp" },
+      { "name": "Cumin seeds", "quantity": "1 tsp" },
+      { "name": "Curry leaves", "quantity": "2 sprigs" },
+      { "name": "Turmeric", "quantity": "½ tsp" },
+      { "name": "Red chili powder", "quantity": "1 tbsp" },
+      { "name": "Oil", "quantity": "4 tbsp" },
+      { "name": "Salt", "quantity": "to taste" }
+    ],
+    "steps": [
+      { "id": 1, "instruction": "Dry roast peanuts, sesame seeds, coconut, and coriander seeds separately on low heat until aromatic. Allow them to cool.", "duration": 300, "tip": "Roasting on a low flame brings out the essential oils and deep nutty flavor.", "expectedResult": "Aromatic, lightly browned roasted nuts and seeds", "validationKeywords": ["roasted", "aromatic", "browned"] },
+      { "id": 2, "instruction": "Transfer the roasted ingredients to a blender. Add a little water and grind into a very smooth, thick paste.", "duration": 180, "tip": "A completely smooth paste is essential for the rich texture of the gravy.", "expectedResult": "Smooth, thick tan paste", "validationKeywords": ["smooth", "thick paste"] },
+      { "id": 3, "instruction": "Heat 2 tbsp oil in a wide pan. Shallow fry the slit eggplants on medium heat until they are soft, blistered, and 80% cooked. Remove and set aside.", "duration": 480, "tip": "Keep the stems attached; it holds the eggplant together and looks authentic.", "expectedResult": "Soft, blistered eggplants", "validationKeywords": ["blistered", "soft", "fried"] },
+      { "id": 4, "instruction": "In the same pan, add the remaining 2 tbsp oil. Add mustard seeds and cumin seeds. Once they splutter, add curry leaves and finely chopped onions. Sauté until onions turn golden brown.", "duration": 300, "tip": "Curry leaves are the soul of South Indian curries—do not skip them.", "expectedResult": "Golden onions and aromatic curry leaves", "validationKeywords": ["golden", "spluttering", "sautéed"] },
+      { "id": 5, "instruction": "Add ginger-garlic paste and sauté for 1 minute. Add turmeric, red chili powder, and salt. Stir well for 30 seconds to roast the spices.", "duration": 90, "tip": "Keep the heat low when adding dry spices so they don't burn.", "expectedResult": "Aromatic, dark red spice base", "validationKeywords": ["red spice", "aromatic"] },
+      { "id": 6, "instruction": "Add the ground peanut-sesame-coconut paste to the pan. Cook on medium-low heat for 8-10 minutes, stirring frequently, until oil starts leaving the sides of the pan.", "duration": 600, "tip": "This step requires patience. The paste must be fully cooked until it releases oil.", "expectedResult": "Thick, rich masala separating from oil", "validationKeywords": ["oil separates", "thick masala"] },
+      { "id": 7, "instruction": "Pour in the tamarind pulp, jaggery, and 1.5 cups of water. Mix well and bring the gravy to a simmer. Carefully drop the fried eggplants into the gravy.", "duration": 180, "tip": "Jaggery perfectly balances the tanginess of the tamarind.", "expectedResult": "Eggplants resting in bubbling rich gravy", "validationKeywords": ["bubbling", "simmering", "eggplants in gravy"] },
+      { "id": 8, "instruction": "Cover the pan and simmer on low heat for 10-12 minutes until the eggplants are completely tender and the gravy has thickened, with a layer of oil floating on top.", "duration": 720, "tip": "The oil floating on top (bagar) is the hallmark of this dish.", "expectedResult": "Rich, nutty, tangy eggplant curry ready to serve", "validationKeywords": ["oil on top", "thick gravy", "tender eggplant"] }
+    ]
+  },
+  {
+    "id": "r015",
+    "name": "Goan Fish Curry",
+    "ingredients": [
+      { "name": "Firm White Fish (Kingfish or Pomfret)", "quantity": "500g, cleaned and sliced" },
+      { "name": "Fresh Grated Coconut", "quantity": "1 cup" },
+      { "name": "Kashmiri Red Chilies", "quantity": "6-8, soaked in warm water" },
+      { "name": "Coriander Seeds", "quantity": "1 tbsp" },
+      { "name": "Cumin Seeds", "quantity": "1 tsp" },
+      { "name": "Turmeric powder", "quantity": "½ tsp" },
+      { "name": "Garlic", "quantity": "4 cloves" },
+      { "name": "Tamarind", "quantity": "small lemon sized ball, soaked in water" },
+      { "name": "Onion", "quantity": "1 medium, finely chopped" },
+      { "name": "Green chilies", "quantity": "2, slit" },
+      { "name": "Coconut Oil", "quantity": "2 tbsp" },
+      { "name": "Salt", "quantity": "to taste" }
+    ],
+    "steps": [
+      { "id": 1, "instruction": "Marinate the fish slices with a pinch of salt and turmeric powder. Set aside for 15 minutes.", "duration": 900, "tip": "This simple marinade removes any fishy odor and firms up the meat.", "expectedResult": "Yellow-tinted fish slices", "validationKeywords": ["marinated", "yellow"] },
+      { "id": 2, "instruction": "In a blender, combine the grated coconut, soaked Kashmiri chilies, coriander seeds, cumin seeds, garlic, and turmeric. Add a little water and grind into an ultra-smooth, bright red paste.", "duration": 300, "tip": "The paste must be completely smooth for the perfect silky Goan curry texture.", "expectedResult": "Smooth, vibrant red coconut-spice paste", "validationKeywords": ["smooth", "red paste", "coconut paste"] },
+      { "id": 3, "instruction": "Heat coconut oil in an earthen pot or heavy pan. Add finely chopped onion and sauté until translucent and soft.", "duration": 240, "tip": "Coconut oil provides the authentic coastal flavor.", "expectedResult": "Soft, translucent onions in hot oil", "validationKeywords": ["soft onions", "translucent"] },
+      { "id": 4, "instruction": "Add the ground red paste to the pan. Cook for 5-7 minutes on medium heat until the raw smell of the spices disappears and the paste deepens in color.", "duration": 420, "tip": "Stir constantly to prevent the coconut paste from sticking.", "expectedResult": "Deep red, bubbling, aromatic cooked paste", "validationKeywords": ["bubbling", "deep red", "cooked paste"] },
+      { "id": 5, "instruction": "Extract the tamarind water and discard the pulp. Add the tamarind water, slit green chilies, and 1.5 cups of water to the pan. Bring the curry to a rolling boil.", "duration": 180, "tip": "Adjust water depending on whether you want to serve it with rice (thinner) or bread (thicker).", "expectedResult": "Boiling orange-red tangy gravy", "validationKeywords": ["boiling", "orange-red gravy", "tangy"] },
+      { "id": 6, "instruction": "Lower the heat to a gentle simmer. Gently slide the marinated fish slices into the curry. Swirl the pot gently (do not use a spoon to stir aggressively, or the fish will break).", "duration": 60, "tip": "Fish is delicate; swirling the pot is the traditional way to mix without breaking the slices.", "expectedResult": "Fish submerged in simmering curry", "validationKeywords": ["fish submerged", "simmering"] },
+      { "id": 7, "instruction": "Cover and cook on low heat for 5-7 minutes until the fish is opaque, flaky, and cooked through. Turn off the heat and let it rest for 10 minutes before serving.", "duration": 420, "tip": "Resting allows the fish to absorb the tangy and spicy flavors of the curry.", "expectedResult": "Flaky fish in rich, tangy red coconut curry", "validationKeywords": ["cooked fish", "flaky", "rich red curry"] }
+    ]
+  },
+  {
+    "id": "r018",
+    "name": "Dal Bati Churma",
+    "ingredients": [
+      { "name": "Whole Wheat Flour (Atta)", "quantity": "3 cups" },
+      { "name": "Semolina (Sooji)", "quantity": "1/2 cup" },
+      { "name": "Mixed Dal (Toor, Moong, Chana, Urad, Masoor)", "quantity": "1 cup, soaked for 2 hours" },
+      { "name": "Ghee", "quantity": "1 cup (divided for dough, baking, and dal)" },
+      { "name": "Jaggery or Powdered Sugar", "quantity": "1/2 cup" },
+      { "name": "Ajwain (Carom seeds)", "quantity": "1 tsp" },
+      { "name": "Onion", "quantity": "1 medium, finely chopped" },
+      { "name": "Tomato", "quantity": "2 medium, chopped" },
+      { "name": "Ginger-garlic paste", "quantity": "1 tbsp" },
+      { "name": "Green chilies", "quantity": "2, chopped" },
+      { "name": "Cumin seeds", "quantity": "1 tsp" },
+      { "name": "Turmeric powder", "quantity": "1/2 tsp" },
+      { "name": "Red chili powder", "quantity": "1 tbsp" },
+      { "name": "Garam masala", "quantity": "1 tsp" },
+      { "name": "Salt", "quantity": "to taste" }
+    ],
+    "steps": [
+      { "id": 1, "instruction": "Make the Bati Dough: In a large bowl, mix 2.5 cups wheat flour, semolina, ajwain, salt, and 4 tbsp melted ghee. Rub the ghee into the flour until it resembles breadcrumbs. Gradually add lukewarm water and knead into a stiff, tight dough. Let it rest for 20 minutes.", "duration": 1500, "tip": "The dough MUST be stiff. If it's soft like roti dough, the batis will not be flaky.", "expectedResult": "Stiff, firm dough ball", "validationKeywords": ["stiff dough", "firm", "crumbly texture mixed"] },
+      { "id": 2, "instruction": "Pinch off lemon-sized portions of the dough and roll them into tight round balls. Press the center lightly with your thumb to create a small indent (this helps them cook evenly).", "duration": 300, "tip": "Don't worry if there are a few cracks on the surface; it adds to the rustic texture.", "expectedResult": "Round dough balls with a center indent", "validationKeywords": ["round balls", "indent", "cracked surface"] },
+      { "id": 3, "instruction": "Preheat your oven to 200°C (390°F) or heat a gas tandoor/heavy kadhai. Bake the batis for 30-40 minutes, turning them over every 10 minutes, until they are golden brown and cooked from the inside.", "duration": 2400, "tip": "Bake until they feel light and have a hard, crusty exterior.", "expectedResult": "Hard, crusty, golden-brown baked balls", "validationKeywords": ["baked", "golden-brown", "crusty"] },
+      { "id": 4, "instruction": "While batis bake, pressure cook the soaked mixed dal with 3 cups water, turmeric, and salt for 4-5 whistles until completely soft and mushy. Whisk the dal lightly.", "duration": 1200, "tip": "Panchmel (5-lentil) dal is traditional, but you can use whatever combination you have.", "expectedResult": "Soft, thoroughly cooked and mushy lentils", "validationKeywords": ["mushy", "soft dal", "cooked"] },
+      { "id": 5, "instruction": "Prepare the Dal Tadka: Heat 3 tbsp ghee in a pan. Add cumin seeds. When they splutter, add onions, green chilies, and ginger-garlic paste. Sauté until onions are golden.", "duration": 300, "tip": "Ghee is non-negotiable for authentic Rajasthani flavor.", "expectedResult": "Golden onions and aromatic spices in ghee", "validationKeywords": ["golden onions", "ghee", "sautéed"] },
+      { "id": 6, "instruction": "Add tomatoes, red chili powder, and cook until tomatoes are soft and ghee separates. Pour this tadka over the boiled dal. Simmer for 5 minutes and finish with garam masala.", "duration": 420, "tip": "The dal should be slightly thin as the batis will absorb a lot of liquid.", "expectedResult": "Spicy, aromatic mixed dal with a layer of ghee", "validationKeywords": ["spicy dal", "ghee layer", "aromatic"] },
+      { "id": 7, "instruction": "Make the Churma: Take 3-4 baked batis, break them into pieces, and let them cool slightly. Grind them in a mixer to a coarse powder.", "duration": 180, "tip": "Do not grind them into a fine powder; it needs a granular, sandy texture.", "expectedResult": "Coarse, sandy wheat powder", "validationKeywords": ["coarse powder", "sandy texture"] },
+      { "id": 8, "instruction": "Heat 2 tbsp ghee in a pan, roast the coarse powder for 2-3 minutes until aromatic. Turn off heat, let it cool slightly, and mix in the jaggery or powdered sugar.", "duration": 240, "tip": "Mix sugar only when it's slightly cool, otherwise the sugar will melt and make it sticky.", "expectedResult": "Sweet, rich, crumbly churma", "validationKeywords": ["sweet", "crumbly", "rich"] },
+      { "id": 9, "instruction": "To serve: Lightly crush a hot bati on a plate, pour a generous amount of hot dal over it, drizzle with extra melted ghee, and serve alongside the sweet churma.", "duration": 60, "tip": "This is a heavy, soul-satisfying meal—enjoy every bite!", "expectedResult": "The ultimate Rajasthani thali plate", "validationKeywords": ["crushed bati", "dal poured over", "ready"] }
+    ]
+  }
+]
